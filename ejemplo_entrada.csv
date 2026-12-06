@@ -1,0 +1,2 @@
+Administrative,Administrative_Duration,Informational,Informational_Duration,ProductRelated,ProductRelated_Duration,BounceRates,ExitRates,SpecialDay,Month,OperatingSystems,Browser,Region,TrafficType,VisitorType,Weekend
+0,0.0,0,0.0,15,216.0,0.023809524,0.066666667,1.0,May,2,2,6,1,Returning_Visitor,True

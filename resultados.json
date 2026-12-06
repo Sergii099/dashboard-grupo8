@@ -1,0 +1,163 @@
+{
+    "grupo": 8,
+    "modelo": "Random Forest",
+    "semilla": 8,
+    "umbral": 0.42,
+    "registros_entrenamiento": 6842,
+    "registros_prueba": 2933,
+    "metricas_random_forest": {
+        "Accuracy": 0.6730310262529833,
+        "Precisión": 0.28931875525651807,
+        "Recall": 0.7510917030567685,
+        "F1-score": 0.4177292046144505
+    },
+    "metricas_arbol": {
+        "Accuracy": 0.5912035458574838,
+        "Precisión": 0.2488135593220339,
+        "Recall": 0.8013100436681223,
+        "F1-score": 0.3797206414899121
+    },
+    "auc_roc": 0.7832358519694763,
+    "average_precision": 0.37805900092157524,
+    "matriz_confusion": [
+        [
+            1630,
+            845
+        ],
+        [
+            114,
+            344
+        ]
+    ],
+    "criterio_exito": {
+        "precision": 0.3,
+        "recall": 0.7
+    },
+    "columnas_modelo": [
+        "Administrative",
+        "Administrative_Duration",
+        "Informational",
+        "Informational_Duration",
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "BounceRates",
+        "ExitRates",
+        "SpecialDay",
+        "Month",
+        "OperatingSystems",
+        "Browser",
+        "Region",
+        "TrafficType",
+        "VisitorType",
+        "Weekend",
+        "Total_Pages",
+        "Total_Duration",
+        "Product_Page_Ratio"
+    ],
+    "columnas_entrada": [
+        "Administrative",
+        "Administrative_Duration",
+        "Informational",
+        "Informational_Duration",
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "BounceRates",
+        "ExitRates",
+        "SpecialDay",
+        "Month",
+        "OperatingSystems",
+        "Browser",
+        "Region",
+        "TrafficType",
+        "VisitorType",
+        "Weekend"
+    ],
+    "categorias": {
+        "Month": [
+            "May",
+            "Mar",
+            "Nov",
+            "Dec",
+            "Oct",
+            "Sep",
+            "Jul",
+            "Aug",
+            "June",
+            "Feb"
+        ],
+        "OperatingSystems": [
+            2,
+            3,
+            1,
+            4,
+            8,
+            7,
+            6,
+            5
+        ],
+        "Browser": [
+            2,
+            4,
+            1,
+            8,
+            5,
+            6,
+            3,
+            13,
+            10,
+            7,
+            9,
+            12,
+            11
+        ],
+        "Region": [
+            6,
+            3,
+            1,
+            2,
+            8,
+            4,
+            7,
+            5,
+            9
+        ],
+        "TrafficType": [
+            1,
+            2,
+            7,
+            6,
+            3,
+            5,
+            11,
+            8,
+            4,
+            13,
+            10,
+            20,
+            15,
+            19,
+            9,
+            14,
+            16,
+            18,
+            17
+        ],
+        "VisitorType": [
+            "Returning_Visitor",
+            "New_Visitor",
+            "Other"
+        ],
+        "Weekend": [
+            true,
+            false
+        ]
+    },
+    "version_python": "3.13.18",
+    "versiones_librerias": {
+        "scikit-learn": "1.6.1",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "scipy": "1.16.3",
+        "joblib": "1.6.0"
+    }
+}
